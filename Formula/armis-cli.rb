@@ -1,30 +1,30 @@
 class ArmisCli < Formula
   desc "Enterprise-grade CLI tool for static application security scanning"
   homepage "https://github.com/ArmisSecurity/armis-cli"
-  version "1.30.0"
+  version "1.31.0"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.30.0/armis-cli-darwin-amd64.tar.gz"
-      sha256 "2a75ec989bdf6fe25f18bf838d47b5823bc56dc3f46291adbe5083489f542b42"
+      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.31.0/armis-cli-darwin-amd64.tar.gz"
+      sha256 "9592a37dfbbaf3e554d80686c954617eab07611a6064cbcf026101465d0e6dbe"
     end
 
     on_arm do
-      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.30.0/armis-cli-darwin-arm64.tar.gz"
-      sha256 "6e322531fd4e8071190027edbd6bcce84e2763e0f960401e1a0d65153e17a8a3"
+      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.31.0/armis-cli-darwin-arm64.tar.gz"
+      sha256 "b5eb6575e8b3674f772c75a22557b7bc2812d6c6dbcb69b12d71c57838b16288"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.30.0/armis-cli-linux-amd64.tar.gz"
-      sha256 "4c126812135b6cf321272d18b8eb42de8ee90839a6f8e9f72509516129d1e588"
+      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.31.0/armis-cli-linux-amd64.tar.gz"
+      sha256 "2ddf1a2bfba37ba956834b6aa8f29643ebe86dce4e755b8de0e7ebb195815c1c"
     end
 
     on_arm do
-      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.30.0/armis-cli-linux-arm64.tar.gz"
-      sha256 "6cf55b2ec28bbdbad370fe18a1873284222eb78890107f8a792432fd8d6a24d5"
+      url "https://github.com/ArmisSecurity/armis-cli/releases/download/v1.31.0/armis-cli-linux-arm64.tar.gz"
+      sha256 "686248be9e8134129f18a3721b298a4a769e6bec6a6dd082c2404d17c46679fa"
     end
   end
 
